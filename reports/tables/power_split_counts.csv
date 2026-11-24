@@ -1,0 +1,11 @@
+block,train,val,test
+charging|Backdoor,8497,2847,2828
+charging|cryptojacking,5071,1685,1718
+charging|none,4183,1394,1370
+idle|Backdoor,4153,1395,1417
+idle|cryptojacking,1894,639,589
+idle|none,4427,1511,1478
+idle|syn-flood,8067,2731,2719
+idle|syn-stealth,4202,1452,1418
+idle|tcp-flood,12809,4299,4259
+idle|vuln-scan,15703,5287,5256

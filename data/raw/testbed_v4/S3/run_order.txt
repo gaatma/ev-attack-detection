@@ -1,0 +1,24 @@
+01. recon (idle) - recon 12
+02. benign_idle (idle) - quiet 300s no car
+03. heartbeat_flood (idle) - HB x12 @5s
+04. benign_admin (idle) - admin:getbasereport
+05. benign_admin (idle) - admin:getprofiles
+06. recon (idle) - recon 6
+07. heartbeat_flood (idle) - HB x20 @1.5s
+08. coordinated (charging) - recon12+clamp6+flood20
+09. load_manipulation (charging) - clamp 12A stealthy
+10. benign_admin (charging) - admin:setprofile
+11. load_manipulation (charging) - clamp 10A
+12. benign_charging (charging) - charging 600s
+13. load_manipulation (charging) - clamp 6A
+14. heartbeat_flood (charging) - HB x20 @1.5s
+15. recon (charging) - recon 12
+16. coordinated (charging) - recon12+clamp6+flood20
+17. heartbeat_flood (charging) - HB x30 @0.5s
+18. demand_response (charging) - DR 16->12->10A
+19. benign_charging (charging) - charging 600s
+20. benign_admin (charging) - admin:triggerstatus
+21. load_manipulation (charging) - clamp 2A stop
+22. recon (charging) - recon 20
+23. demand_response (charging) - DR 16->12->10A
+24. demand_response (charging) - DR 16->12->10A

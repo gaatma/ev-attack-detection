@@ -1,0 +1,6 @@
+target,S1,S2,S3
+benign,9740,8120,6116
+load_manipulation,1156,1150,1160
+coordinated,960,960,966
+heartbeat_flood,524,432,526
+recon,400,343,408

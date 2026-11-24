@@ -1,0 +1,5 @@
+measurand,unit,count,min,median,max,std
+Current.Import,A,740,0.0,15.96,16.16,7.12
+Energy.Active.Import.Register,Wh,1308,0.0,2081.5,15103.0,3123.57
+Power.Active.Import,W,236,3482.0,3579.0,10863.0,3087.83
+Voltage,V,603,219.81,222.0,230.08,2.07

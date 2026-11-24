@@ -1,0 +1,9 @@
+,labeled_frames_v2,metervalues_v2
+requestMessageId,50.0,
+run_id,4.2,
+transactionEventId,,4.0
+transactionDatabaseId,,4.0
+stopTransactionDatabaseId,,100.0
+connectorId,,100.0
+tariffId,,100.0
+transactionId,,4.0

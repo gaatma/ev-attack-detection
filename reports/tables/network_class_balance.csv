@@ -1,0 +1,6 @@
+device,state,benign,dos,recon
+EVSE-A,charging,14.0,270087.0,45622.0
+EVSE-A,idle,68.0,204710.0,27353.0
+EVSE-B,charging,0.0,270716.0,772609.0
+EVSE-B,idle,0.0,270281.0,318459.0
+EVSE-B,maliciousev,0.0,0.0,564781.0

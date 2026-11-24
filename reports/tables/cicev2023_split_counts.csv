@@ -1,0 +1,5 @@
+partition,gaussian,attack,normal
+dev,False,870,792
+dev,True,77,80
+test,False,305,279
+test,True,26,27

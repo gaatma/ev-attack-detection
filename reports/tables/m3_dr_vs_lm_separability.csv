@@ -1,0 +1,25 @@
+comparison,features,model,phase,S1→S2,S2→S1
+all clamps,network: rate + message types (B),Gradient boosting,transition,0.742,0.492
+all clamps,network: rate + message types (B),Gradient boosting,hold,0.622,0.565
+all clamps,network: rate + message types (B),k-NN,transition,0.692,0.792
+all clamps,network: rate + message types (B),k-NN,hold,0.614,0.557
+all clamps,power only,Gradient boosting,transition,0.683,0.642
+all clamps,power only,Gradient boosting,hold,0.689,0.788
+all clamps,power only,k-NN,transition,0.675,0.583
+all clamps,power only,k-NN,hold,0.779,0.836
+all clamps,combined: B + power,Gradient boosting,transition,0.717,0.642
+all clamps,combined: B + power,Gradient boosting,hold,0.746,0.772
+all clamps,combined: B + power,k-NN,transition,0.725,0.625
+all clamps,combined: B + power,k-NN,hold,0.718,0.712
+only 10 A and 12 A clamps,network: rate + message types (B),Gradient boosting,transition,0.633,0.4
+only 10 A and 12 A clamps,network: rate + message types (B),Gradient boosting,hold,0.62,0.539
+only 10 A and 12 A clamps,network: rate + message types (B),k-NN,transition,0.633,0.617
+only 10 A and 12 A clamps,network: rate + message types (B),k-NN,hold,0.585,0.556
+only 10 A and 12 A clamps,power only,Gradient boosting,transition,0.683,0.583
+only 10 A and 12 A clamps,power only,Gradient boosting,hold,0.605,0.627
+only 10 A and 12 A clamps,power only,k-NN,transition,0.65,0.567
+only 10 A and 12 A clamps,power only,k-NN,hold,0.678,0.686
+only 10 A and 12 A clamps,combined: B + power,Gradient boosting,transition,0.75,0.6
+only 10 A and 12 A clamps,combined: B + power,Gradient boosting,hold,0.614,0.615
+only 10 A and 12 A clamps,combined: B + power,k-NN,transition,0.6,0.517
+only 10 A and 12 A clamps,combined: B + power,k-NN,hold,0.629,0.556

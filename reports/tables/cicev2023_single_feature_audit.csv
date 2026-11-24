@@ -1,0 +1,18 @@
+,random row split,leave-one-scenario-out
+auth_count,0.981,0.977
+cycles_std,0.978,0.982
+cycles_min,0.919,0.907
+gap_mean,0.891,0.877
+branch_std,0.885,0.864
+instructions_min,0.872,0.865
+gap_std,0.834,0.833
+branch_mean,0.827,0.822
+instructions_mean,0.826,0.79
+branch_min,0.826,0.821
+instructions_std,0.792,0.748
+branch_max,0.787,0.77
+gap_min,0.781,0.783
+cycles_max,0.745,0.735
+instructions_max,0.648,0.59
+cycles_mean,0.64,0.653
+window_index,0.5,0.5

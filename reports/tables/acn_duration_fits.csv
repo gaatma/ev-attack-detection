@@ -1,0 +1,14 @@
+site,arrival_period,model,a,b,n,mu,sigma,ks_truncated_gaussian,lognormal_s,lognormal_scale_h,ks_lognormal,mix_weight_1,mix_mu_1,mix_sigma_1,mix_mu_2,mix_sigma_2,ks_mixture
+caltech,all,mixture_2_truncated_gaussians,0.217,25.979,3917,3.352,4.881,0.08,0.853,4.13,0.135,0.237,1.47,0.854,6.427,3.444,0.048
+caltech,night (22-06),mixture_2_truncated_gaussians,0.567,19.665,33,0.567,10.005,0.134,0.951,5.284,0.171,0.327,1.112,1.43,10.216,4.345,0.059
+caltech,morning (06-11),mixture_2_truncated_gaussians,0.286,26.228,2357,6.418,3.359,0.129,0.716,5.569,0.21,0.463,0.286,5.586,8.385,1.242,0.014
+caltech,midday (11-16),truncated_gaussian,0.305,19.575,1023,1.837,3.515,0.022,0.758,2.938,0.084,0.975,2.29,3.072,7.329,5.214,0.028
+caltech,evening (16-22),mixture_2_truncated_gaussians,0.187,26.831,500,0.187,5.56,0.388,0.911,2.001,0.119,0.846,1.478,1.166,9.69,10.32,0.06
+jpl,all,mixture_2_truncated_gaussians,0.472,13.263,7121,7.057,4.435,0.128,0.648,5.921,0.188,0.476,3.638,2.312,9.634,1.037,0.029
+jpl,night (22-06),mixture_2_truncated_gaussians,0.961,15.405,799,9.09,2.403,0.195,0.376,8.588,0.271,0.407,8.021,4.094,9.743,0.652,0.036
+jpl,morning (06-11),mixture_2_truncated_gaussians,1.044,13.145,4234,8.527,2.587,0.151,0.384,7.852,0.217,0.477,6.872,3.118,9.602,0.694,0.018
+jpl,midday (11-16),mixture_2_truncated_gaussians,0.327,11.144,1515,3.31,2.192,0.054,0.56,3.207,0.052,0.934,3.285,1.727,8.137,3.593,0.033
+jpl,evening (16-22),mixture_2_truncated_gaussians,0.176,11.227,569,1.027,2.667,0.089,0.664,2.151,0.044,0.589,1.874,0.883,2.709,2.891,0.037
+office1,all,mixture_2_truncated_gaussians,0.37,12.469,583,5.54,3.327,0.049,0.662,4.909,0.144,0.195,1.765,1.275,6.73,2.341,0.018
+office1,morning (06-11),mixture_2_truncated_gaussians,0.618,12.498,309,6.682,3.842,0.067,0.612,5.734,0.153,0.496,3.528,3.336,8.673,1.716,0.029
+office1,midday (11-16),mixture_2_truncated_gaussians,0.351,9.071,259,5.287,3.054,0.068,0.642,4.299,0.164,0.602,3.374,2.478,6.808,0.953,0.031

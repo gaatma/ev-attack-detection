@@ -1,0 +1,13 @@
+action,benign,heartbeat_flood,load_manipulation,recon
+BootNotification,2,0,0,0
+GetBaseReport,0,0,0,48
+GetChargingProfiles,0,0,10,0
+Heartbeat,4420,166,8,6
+MeterValues,592,0,0,0
+NotifyReport,0,0,0,144
+ReportChargingProfiles,0,0,18,0
+RequestStartTransaction,2,0,0,0
+SecurityEventNotification,2,0,0,0
+SetChargingProfile,0,0,10,0
+StatusNotification,4,0,0,0
+TriggerMessage,0,160,0,0

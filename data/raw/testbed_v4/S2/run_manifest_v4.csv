@@ -1,0 +1,25 @@
+run_id,session_id,scenario,state,start,end,status,params,current_before,current_during,current_after
+S2_recon_01,S2,recon,idle,2026-11-19 21:16:28.086+00,2026-11-19 21:16:46.877+00,ok,recon 12,,,
+S2_recon_02,S2,recon,idle,2026-11-19 21:18:46.878+00,2026-11-19 21:19:03.736+00,ok,recon 6,,,
+S2_heartbeat_flood_01,S2,heartbeat_flood,idle,2026-11-19 21:21:03.737+00,2026-11-19 21:21:48.906+00,ok,HB x20 @1.5s,,,
+S2_benign_admin_01,S2,benign_admin,idle,2026-11-19 21:23:48.907+00,2026-11-19 21:23:58.961+00,ok,admin:getprofiles,,,
+S2_benign_idle_01,S2,benign_idle,idle,2026-11-19 21:25:58.962+00,2026-11-19 21:31:00.968+00,ok,quiet 300s no car,,,
+S2_benign_admin_02,S2,benign_admin,idle,2026-11-19 21:33:00.969+00,2026-11-19 21:33:10.982+00,ok,admin:getbasereport,,,
+S2_heartbeat_flood_02,S2,heartbeat_flood,idle,2026-11-19 21:35:10.983+00,2026-11-19 21:36:26.080+00,ok,HB x12 @5s,,,
+S2_demand_response_01,S2,demand_response,charging,2026-11-19 22:17:46.943+00,2026-11-19 22:21:44.238+00,ok,DR 16->12->10A,16.02,9.99,15.89
+S2_recon_03,S2,recon,charging,2026-11-19 22:23:44.239+00,2026-11-19 22:24:05.396+00,ok,recon 20,,,
+S2_heartbeat_flood_03,S2,heartbeat_flood,charging,2026-11-19 22:26:05.397+00,2026-11-19 22:26:35.579+00,ok,HB x30 @0.5s,,,
+S2_demand_response_02,S2,demand_response,charging,2026-11-19 22:28:35.579+00,2026-11-19 22:32:31.516+00,ok,DR 16->12->10A,16.11,9.97,15.89
+S2_load_manipulation_01,S2,load_manipulation,charging,2026-11-19 22:34:31.517+00,2026-11-19 22:38:03.458+00,ok,clamp 12A stealthy,16.06,12.05,16.0
+S2_heartbeat_flood_04,S2,heartbeat_flood,charging,2026-11-19 22:40:03.459+00,2026-11-19 22:40:48.621+00,ok,HB x20 @1.5s,,,
+S2_benign_charging_01,S2,benign_charging,charging,2026-11-19 22:42:48.622+00,2026-11-19 22:52:50.629+00,ok,charging 600s,,,
+S2_coordinated_01,S2,coordinated,charging,2026-11-19 22:54:50.629+00,2026-11-19 22:58:36.474+00,ok,recon12+clamp6+flood20,16.08,6.02,16.11
+S2_load_manipulation_02,S2,load_manipulation,charging,2026-11-19 23:00:36.475+00,2026-11-19 23:04:08.496+00,ok,clamp 6A,16.12,6.05,16.1
+S2_load_manipulation_03,S2,load_manipulation,charging,2026-11-19 23:06:08.497+00,2026-11-19 23:09:40.513+00,ok,clamp 10A,16.09,10.04,16.11
+S2_benign_charging_02,S2,benign_charging,charging,2026-11-19 23:11:40.514+00,2026-11-19 23:21:42.528+00,ok,charging 600s,,,
+S2_benign_admin_03,S2,benign_admin,charging,2026-11-19 23:23:42.529+00,2026-11-19 23:23:52.542+00,ok,admin:triggerstatus,,,
+S2_load_manipulation_04,S2,load_manipulation,charging,2026-11-19 23:25:52.543+00,2026-11-19 23:29:24.479+00,ok,clamp 2A stop,15.91,0.0,16.12
+S2_benign_admin_04,S2,benign_admin,charging,2026-11-19 23:31:24.480+00,2026-11-19 23:31:36.793+00,ok,admin:setprofile,,,
+S2_coordinated_02,S2,coordinated,charging,2026-11-19 23:33:36.794+00,2026-11-19 23:37:22.508+00,ok,recon12+clamp6+flood20,16.08,6.06,16.09
+S2_demand_response_03,S2,demand_response,charging,2026-11-19 23:39:22.509+00,2026-11-19 23:43:18.815+00,ok,DR 16->12->10A,16.16,10.1,15.89
+S2_recon_04,S2,recon,charging,2026-11-19 23:45:18.816+00,2026-11-19 23:45:37.512+00,ok,recon 12,,,

@@ -1,0 +1,3 @@
+measurand,unit,count,min,median,max,std
+Energy.Active.Import.Register,Wh,1184,0.0,0.0,0.0,0.0
+Voltage,V,888,229.92,230.002,230.079,0.029

@@ -1,0 +1,7 @@
+State,group,count,mean,median,std
+charging,benign,6947,3154.0,3040.0,471.0
+charging,host,22646,4048.0,4100.0,843.0
+idle,benign,7416,2469.0,2320.0,275.0
+idle,dos,34884,3402.0,2560.0,1199.0
+idle,host,10087,3519.0,3240.0,1004.0
+idle,recon,33318,2531.0,2420.0,234.0

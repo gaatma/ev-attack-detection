@@ -1,0 +1,6 @@
+label,S1,S2,S3,mixed windows
+benign,766,705,452,0
+coordinated,47,47,47,0
+heartbeat_flood,23,22,23,4
+load_manipulation,88,89,91,0
+recon,43,34,54,10

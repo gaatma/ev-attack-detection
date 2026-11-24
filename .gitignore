@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# public datasets and raw captures -> shared via OneDrive
+data/raw/EVSE-A/
+data/raw/EVSE-B/
+data/raw/EVSE-B-PowerCombined.csv
+data/raw/cicev2023/
+data/raw/acn/
+data/raw/testbed_v2/
+*.pcap

@@ -1,0 +1,4 @@
+train,held_out,exact_copies_all,exact_copies_attack_windows,median_dist_heldout_to_train,median_dist_train_to_train
+S1,S2,0.0%,0.0%,0.055,0.043
+S2,S1,0.0%,0.0%,0.082,0.034
+S1+S2,S3,9.6%,0.9%,1.317,0.036

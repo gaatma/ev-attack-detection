@@ -1,0 +1,17 @@
+,"stealthy, leave-one-scenario-out"
+gap_min,0.987
+gap_mean,0.94
+auth_count,0.928
+cycles_std,0.911
+cycles_max,0.799
+cycles_min,0.772
+cycles_mean,0.719
+gap_std,0.707
+instructions_min,0.636
+instructions_mean,0.608
+instructions_max,0.607
+instructions_std,0.589
+branch_min,0.587
+branch_mean,0.534
+branch_std,0.503
+branch_max,0.48

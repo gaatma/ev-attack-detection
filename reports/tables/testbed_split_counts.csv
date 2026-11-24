@@ -1,0 +1,5 @@
+scenario,dev,test
+benign,4746,276
+heartbeat_flood,162,162
+load_manipulation,16,26
+recon,98,98

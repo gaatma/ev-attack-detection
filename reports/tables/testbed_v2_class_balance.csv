@@ -1,0 +1,5 @@
+scenario,messages,share_%
+heartbeat_flood,824,38.4
+benign,720,33.6
+recon,508,23.7
+load_manipulation,92,4.3

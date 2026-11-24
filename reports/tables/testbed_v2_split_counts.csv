@@ -1,0 +1,5 @@
+scenario,train,val,test
+benign,304,32,384
+heartbeat_flood,494,166,164
+load_manipulation,50,24,18
+recon,304,102,102
