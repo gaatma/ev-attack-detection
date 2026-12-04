@@ -1,0 +1,26 @@
+,MI with class,MI with state,layer
+current_min_A,0.528,0.376,power
+current_mean_A,0.44,0.383,power
+mean_gap_s,0.438,0.232,network (rate)
+power_mean_kW,0.43,0.383,power
+energy_Wh,0.425,0.383,power
+mean_payload_len,0.422,0.27,network (rate)
+n_requests,0.333,0.213,network (rate)
+n_from_station,0.322,0.219,network (rate)
+cnt_MeterValues,0.313,0.279,network (message type)
+n_msgs,0.309,0.213,network (rate)
+cnt_NotifyReport,0.304,0.0,network (message type)
+cnt_TransactionEvent,0.234,0.214,network (message type)
+current_change_vs_60s_A,0.163,0.361,power
+current_slope_A_per_s,0.122,0.358,power
+n_distinct_actions,0.12,0.101,network (rate)
+cnt_TriggerMessage,0.097,0.041,network (message type)
+cnt_Heartbeat,0.065,0.0,network (message type)
+cnt_GetChargingProfiles,0.041,0.01,network (message type)
+cnt_SetChargingProfile,0.028,0.002,network (message type)
+cnt_ReportChargingProfiles,0.025,0.026,network (message type)
+cnt_GetBaseReport,0.018,0.0,network (message type)
+cnt_SetVariables,0.016,0.0,network (message type)
+cnt_StatusNotification,0.0,0.0,network (message type)
+cnt_CostUpdated,0.0,0.031,network (message type)
+cnt_ClearChargingProfile,0.0,0.0,network (message type)

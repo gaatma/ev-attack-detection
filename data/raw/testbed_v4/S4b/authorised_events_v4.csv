@@ -1,0 +1,5 @@
+timestamp,run_id,station,evseId,profile_id,limit,issuer
+2026-12-02 17:09:32.753+00,S4b_demand_response_02,cp001,2,100042,13,grid_operator
+2026-12-02 17:59:56.155+00,S4b_demand_response_03,cp001,2,100049,11,grid_operator
+2026-12-02 18:06:37.628+00,S4b_demand_response_04,cp001,2,100052,12,grid_operator
+2026-12-02 18:25:10.077+00,S4b_demand_response_05,cp001,2,100057,8,grid_operator
