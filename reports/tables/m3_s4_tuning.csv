@@ -1,0 +1,37 @@
+model,config,val_F1
+Naive Bayes,{},0.588
+Logistic Regression,{'C': 0.01},0.544
+Logistic Regression,{'C': 0.1},0.569
+Logistic Regression,{'C': 1},0.569
+Logistic Regression,{'C': 10},0.569
+k-NN,"{'n_neighbors': 5, 'weights': 'uniform'}",0.714
+k-NN,"{'n_neighbors': 5, 'weights': 'distance'}",0.732
+k-NN,"{'n_neighbors': 15, 'weights': 'uniform'}",0.6
+k-NN,"{'n_neighbors': 15, 'weights': 'distance'}",0.702
+k-NN,"{'n_neighbors': 31, 'weights': 'uniform'}",0.501
+k-NN,"{'n_neighbors': 31, 'weights': 'distance'}",0.637
+SVM (RBF),"{'C': 1, 'gamma': 'scale'}",0.578
+SVM (RBF),"{'C': 1, 'gamma': 0.1}",0.594
+SVM (RBF),"{'C': 10, 'gamma': 'scale'}",0.576
+SVM (RBF),"{'C': 10, 'gamma': 0.1}",0.734
+Decision tree,{'max_depth': 3},0.494
+Decision tree,{'max_depth': 5},0.623
+Decision tree,{'max_depth': 8},0.704
+Random forest,"{'max_depth': None, 'min_samples_leaf': 1}",0.71
+Random forest,"{'max_depth': None, 'min_samples_leaf': 5}",0.752
+Random forest,"{'max_depth': 8, 'min_samples_leaf': 1}",0.731
+Random forest,"{'max_depth': 8, 'min_samples_leaf': 5}",0.75
+Gradient boosting,"{'l2_regularization': 0.0, 'learning_rate': 0.05, 'max_leaf_nodes': 15}",0.689
+Gradient boosting,"{'l2_regularization': 0.0, 'learning_rate': 0.05, 'max_leaf_nodes': 31}",0.688
+Gradient boosting,"{'l2_regularization': 0.0, 'learning_rate': 0.1, 'max_leaf_nodes': 15}",0.688
+Gradient boosting,"{'l2_regularization': 0.0, 'learning_rate': 0.1, 'max_leaf_nodes': 31}",0.68
+Gradient boosting,"{'l2_regularization': 1.0, 'learning_rate': 0.05, 'max_leaf_nodes': 15}",0.704
+Gradient boosting,"{'l2_regularization': 1.0, 'learning_rate': 0.05, 'max_leaf_nodes': 31}",0.689
+Gradient boosting,"{'l2_regularization': 1.0, 'learning_rate': 0.1, 'max_leaf_nodes': 15}",0.69
+Gradient boosting,"{'l2_regularization': 1.0, 'learning_rate': 0.1, 'max_leaf_nodes': 31}",0.683
+XGBoost,"{'learning_rate': 0.03, 'max_depth': 3}",0.694
+XGBoost,"{'learning_rate': 0.03, 'max_depth': 6}",0.698
+XGBoost,"{'learning_rate': 0.1, 'max_depth': 3}",0.693
+XGBoost,"{'learning_rate': 0.1, 'max_depth': 6}",0.683
+XGBoost,"{'learning_rate': 0.3, 'max_depth': 3}",0.681
+XGBoost,"{'learning_rate': 0.3, 'max_depth': 6}",0.691
