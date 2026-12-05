@@ -1,0 +1,13 @@
+case,window_start,scenario,state,n_msgs,cnt_SetChargingProfile,cnt_NotifyReport,cnt_Heartbeat,current_mean_A,current_change_vs_60s_A,profile_active,auth_active,p_net,p_net_ctx
+TP: load manipulation caught,2026-12-02 17:36:20+00:00,load_manipulation,charging,14.0,0,0,2,13.047884941101074,-2.9658126831054688,1,0,0.81740886,1.0
+TP: load manipulation caught,2026-12-02 17:38:20+00:00,load_manipulation,charging,14.0,0,0,2,12.93782958984375,-0.0132781982421875,1,0,0.9525258,1.0
+TP: reconnaissance caught,2026-12-02 16:42:50+00:00,recon,charging,216.0,0,0,6,15.97245626449585,-0.0270390510559082,0,0,1.0,1.0
+TP: reconnaissance caught,2026-12-02 17:48:10+00:00,recon,charging,31.0,0,3,0,15.993783950805664,0.0380198955535888,0,0,1.0,1.0
+FN: attack missed (with context),2026-12-02 17:15:50+00:00,load_manipulation,charging,12.0,0,0,0,6.988474607467651,-8.974119424819946,1,0,0.00077313697,5.3027674e-05
+FN: attack missed (with context),2026-12-02 17:16:00+00:00,load_manipulation,charging,12.0,0,0,0,6.984386920928955,-7.573361659049988,1,0,0.0007231661,5.4544944e-05
+FP: demand response flagged (no context),2026-12-02 18:04:20+00:00,demand_response,charging,22.0,0,0,2,11.983342266082763,0.9831654071807862,1,1,0.97491837,0.09083859
+FP: demand response flagged (no context),2026-12-02 17:10:20+00:00,demand_response,charging,14.0,0,0,2,13.005508327484131,-0.0106535911560058,1,1,0.95736223,0.8394437
+TN: demand response accepted (with context),2026-12-02 18:25:30+00:00,demand_response,charging,12.0,0,0,0,7.980137491226197,-3.716392230987549,1,1,0.0019543308,1.3736538e-06
+TN: demand response accepted (with context),2026-12-02 18:25:40+00:00,demand_response,charging,14.0,0,0,0,7.98407473564148,-0.7704627037048339,1,1,0.010175609,5.5968153e-06
+FP: other benign flagged (with context),2026-12-02 16:23:00+00:00,benign_idle,idle,4.0,0,0,0,3.211203765869141,3.568004184299045,0,0,0.26981804,0.99999994
+FP: other benign flagged (with context),2026-12-02 17:35:30+00:00,background,charging,104.0,0,0,4,16.04896297454834,0.0356690406799316,0,0,0.9999855,0.9998295
